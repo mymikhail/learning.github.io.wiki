@@ -15,3 +15,4 @@ Learn:
  - https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28
  - https://pragmacoders.com/multithreading-go-tutorial/
  - [Data structures in Go: Stacks and queues](https://ieftimov.com/golang-datastructures-stacks-queues)
+ - [Golang weekly](https://golangweekly.com/issues/199)
