@@ -13,3 +13,5 @@ Learn:
  - https://hackernoon.com/golang-clean-archithecture-efd6d7c43047
  - https://www.goin5minutes.com/blog/channel_over_channel/
  - https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28
+ - https://pragmacoders.com/multithreading-go-tutorial/
+ - [Data structures in Go: Stacks and queues](https://ieftimov.com/golang-datastructures-stacks-queues)
