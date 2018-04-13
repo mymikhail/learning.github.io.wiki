@@ -3,6 +3,13 @@ Welcome to the learning_go wiki!
 Framworks:
  - http://go-colly.org/
 
+ORM
+ - http://doc.gorm.io/
+
 Learn: 
+ - https://www.programming-books.io/
  - http://edmundmartin.com/
- - 
+ - http://goinbigdata.com/
+ - https://hackernoon.com/golang-clean-archithecture-efd6d7c43047
+ - https://www.goin5minutes.com/blog/channel_over_channel/
+ - https://blog.travelex.io/blazing-fast-microservice-with-go-and-lambda-d30d95290f28
