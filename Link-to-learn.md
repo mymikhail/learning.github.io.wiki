@@ -16,3 +16,5 @@ Learn:
  - https://pragmacoders.com/multithreading-go-tutorial/
  - [Data structures in Go: Stacks and queues](https://ieftimov.com/golang-datastructures-stacks-queues)
  - [Golang weekly](https://golangweekly.com/issues/199)
+ - [How to build an audio streaming server in Go, part 1](https://medium.com/@valentijnnieman_79984/how-to-build-an-audio-streaming-server-in-go-part-1-1676eed93021)
+ - [SOLID Go Design](https://dave.cheney.net/2016/08/20/solid-go-design)
