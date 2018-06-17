@@ -7,6 +7,7 @@ ORM
  - http://doc.gorm.io/
 
 Learn: 
+ - https://awesome-go.com/
  - https://www.programming-books.io/
  - http://edmundmartin.com/
  - http://goinbigdata.com/
