@@ -3,10 +3,12 @@
 [https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architecture-and-design](https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architecture-and-design)
 
 [https://stackphp.com](https://stackphp.com)
-
+[http://php.net/manual/ru/migration70.incompatible.php](http://php.net/manual/ru/migration70.incompatible.php)
+[http://php.net/manual/ru/migration71.new-features.php](http://php.net/manual/ru/migration71.new-features.php)
 ### Symfony
 [https://knpuniversity.com/screencast/symfony-fundamentals](https://knpuniversity.com/screencast/symfony-fundamentals)
-
+[https://symfony-docs-ru.readthedocs.io/en/latest/http_fundamentals.html](https://symfony-docs-ru.readthedocs.io/en/latest/http_fundamentals.html)
+[https://symfony.com.ua/doc/current/best_practices/introduction.html](https://symfony.com.ua/doc/current/best_practices/introduction.html)
 ### SOLID
 
 ### Patterns
