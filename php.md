@@ -1,11 +1,11 @@
-[https://gist.github.com/codedokode/10539720](https://gist.github.com/codedokode/10539720)
-
-[https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architecture-and-design](https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architecture-and-design)
-
-[https://stackphp.com](https://stackphp.com)
-
-[http://php.net/manual/ru/migration70.incompatible.php](http://php.net/manual/ru/migration70.incompatible.php)
-[http://php.net/manual/ru/migration71.new-features.php](http://php.net/manual/ru/migration71.new-features.php)
+1. [https://gist.github.com/codedokode/10539720](https://gist.github.com/codedokode/10
+539720)
+1. [https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architecture-and-design](https://github.com/phptodayorg/php-must-watch/blob/master/README.md#architectu
+re-and-design)
+1. [https://stackphp.com](
+https://stackphp.com)
+1. [http://php.net/manual/ru/migration70.incompatible.php](http://php.net/manual/ru/migration70.incompatible.php)
+1. [http://php.net/manual/ru/migration71.new-features.php](http://php.net/manual/ru/migration71.new-features.php)
 ### Symfony
 [https://knpuniversity.com/screencast/symfony-fundamentals](https://knpuniversity.com/screencast/symfony-fundamentals)
 [https://symfony-docs-ru.readthedocs.io/en/latest/http_fundamentals.html](https://symfony-docs-ru.readthedocs.io/en/latest/http_fundamentals.html)
