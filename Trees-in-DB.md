@@ -2,28 +2,6 @@
   <h1 class="news-title" itemprop="name headline">
     Способы хранения деревьев в реляционных базах данных
   </h1>
-  <div class="news-item__date">
-    <time datetime="2017-10-20T08:40:27+06:00" itemprop="datePublished">
-      
-      
-      20 октября 2017
-    </time>
-  </div>
-  
-  <div class="news-item__authors">
-    <span itemprop="author" itemscope="" itemtype="http://schema.org/Person"><span itemprop="name">Алена Колесникова</span></span>
-  </div>
-  
-  
-  <div class="news-item__tags icon-tag">
-    
-    <a href="#">RDBMS,</a>
-    
-    <a href="#">Моделирование</a>
-    
-    <a href="#">данных</a>
-    
-  </div>
   
   <div class="text" itemprop="articleBody">
     <p>Древовидные структуры данных являются одним из способов представления иерархической структуры и встречаются во многих предметных областях. Данная статья на простом примере рассматривает четыре наиболее популярных способа представления деревьев в реляционной базе данных.</p>
