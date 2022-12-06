@@ -15,8 +15,19 @@ https://coursehunter.net/course/docker-i-docker-compose-deploy-proekta-s-nulya?l
 
 https://coursehunter.net/course/prodvinutyy-onlayn-kurs-po-backend?lesson=17
 
+
 https://coursehunter.net/course/razrabotka-aukciona-na-slimphp-i-reactjs
 https://coursehunter.net/course/master-klass-po-apache-kafka-i-rabbitmq
+
+https://coursehunter.net/course/c-starter
+
+https://coursehunter.net/course/osnovy-matematiki-dlya-data-science
+
+https://coursehunter.net/course/golang-dlya-inzhenerov
+https://coursehunter.net/course/golang-dlya-inzhenerov
+https://coursehunter.net/course/algoritmy-i-struktury-dannyh
+
+https://coursehunter.net/course/microservices-patterny-i-praktika-postroeniya-mikroservisov
 
 
 
