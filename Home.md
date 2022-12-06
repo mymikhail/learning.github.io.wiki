@@ -8,3 +8,16 @@ https://coursehunter.net/course/javascript-s-nulya-osnovy-yazyka-i-praktika-dlya
 https://coursehunter.net/course/typescript-s-nulya-polnyy-kurs-i-patterny-proektirovaniya
 https://coursehunter.net/course/react-next-js-s-nulya-typescript-hooks-ssr-i-css-grid
 https://coursehunter.net/course/nestjs-s-nulya-sovremennyy-backend-na-typescript-i-node-js
+https://coursehunter.net/course/node-js-s-nulya-osnovy-i-postroenie-arhitektury-prilozheniy
+
+
+https://coursehunter.net/course/docker-i-docker-compose-deploy-proekta-s-nulya?lesson=24
+
+https://coursehunter.net/course/prodvinutyy-onlayn-kurs-po-backend?lesson=17
+
+https://coursehunter.net/course/razrabotka-aukciona-na-slimphp-i-reactjs
+https://coursehunter.net/course/master-klass-po-apache-kafka-i-rabbitmq
+
+
+
+
