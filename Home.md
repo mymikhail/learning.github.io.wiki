@@ -9,6 +9,8 @@ https://coursehunter.net/course/typescript-s-nulya-polnyy-kurs-i-patterny-proekt
 https://coursehunter.net/course/react-next-js-s-nulya-typescript-hooks-ssr-i-css-grid
 https://coursehunter.net/course/nestjs-s-nulya-sovremennyy-backend-na-typescript-i-node-js
 https://coursehunter.net/course/node-js-s-nulya-osnovy-i-postroenie-arhitektury-prilozheniy
+https://coursehunter.net/course/docker-ansible-s-nulya-deploy-i-upravlenie-swarm?lesson=19
+
 
 
 https://coursehunter.net/course/docker-i-docker-compose-deploy-proekta-s-nulya?lesson=24
@@ -37,7 +39,13 @@ https://coursehunter.net/course/chistaya-arhitektura-na-praktike
 https://coursehunter.net/course/tvoy-put-v-mir-data-analytics-chast-1
 https://coursehunter.net/course/professiya-arhitektor-po?lesson=15
 https://coursehunter.net/course/mongodb-polnoe-rukovodstvo?lesson=211
+https://coursehunter.net/course/super-intensiv-ci-cd-ili-nepreryvnaya-postavka-s-docker-i-kubernetes
 
+https://coursehunter.net/course/matematika-dlya-analiza-dannyh-chast-1
+
+https://coursehunter.net/course/system-design-proektirovanie-sistem
+
+https://coursehunter.net/course/apache-kafka-dlya-razrabotchikov
 
 
 
