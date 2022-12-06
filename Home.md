@@ -29,6 +29,19 @@ https://coursehunter.net/course/algoritmy-i-struktury-dannyh
 
 https://coursehunter.net/course/microservices-patterny-i-praktika-postroeniya-mikroservisov
 
+https://coursehunter.net/course/videokurs-po-docker
+
+https://coursehunter.net/course/algoritmy-i-struktury-dannyh-ot-a-do-ya
+
+https://coursehunter.net/course/chistaya-arhitektura-na-praktike
+https://coursehunter.net/course/tvoy-put-v-mir-data-analytics-chast-1
+https://coursehunter.net/course/professiya-arhitektor-po?lesson=15
+https://coursehunter.net/course/mongodb-polnoe-rukovodstvo?lesson=211
+
+
+
+
+
 
 
 
