@@ -48,7 +48,7 @@ https://coursehunter.net/course/system-design-proektirovanie-sistem
 https://coursehunter.net/course/apache-kafka-dlya-razrabotchikov
 
 
-
+https://coursehunter.net/course/javascript-polnyy-kurs-po-javascript-s-praktikoy?lesson=2
 
 
 
